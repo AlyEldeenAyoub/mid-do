@@ -1,0 +1,106 @@
+body {
+  background: #e7dbc7;
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.split-container {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+}
+
+.left-section, .right-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.left-section {
+  background: linear-gradient(135deg, #fff7ed 60%, #e7dbc7 100%);
+}
+
+.right-section {
+  background: #e7dbc7;
+}
+
+.right-section img {
+  max-width: 80%;
+  max-height: 80vh;
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 24px rgba(100, 80, 40, 0.09);
+  background: #eee4d7;
+}
+
+.content {
+  text-align: left;
+  max-width: 340px;
+  margin: 0 2rem;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #536878;
+  letter-spacing: 2px;
+}
+
+p {
+  color: #3b3663;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.subscribe-form {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-start;
+}
+
+.subscribe-form input[type="email"] {
+  padding: 0.8rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #bdb8d7;
+  font-size: 1rem;
+  outline: none;
+  width: 180px;
+  background: #f5f0e5;
+}
+
+.subscribe-form button {
+  padding: 0.8rem 1.2rem;
+  border-radius: 0.5rem;
+  border: none;
+  background: #D2B48C;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.subscribe-form button:hover {
+  background: #536878;
+}
+
+@media (max-width: 900px) {
+  .split-container {
+    flex-direction: column;
+  }
+  .left-section, .right-section {
+    flex: none;
+    width: 100%;
+    min-height: 45vh;
+  }
+  .content {
+    margin: 2rem;
+    max-width: 100%;
+    text-align: center;
+  }
+  .right-section img {
+    max-width: 65vw;
+    max-height: 40vh;
+    margin: 2rem 0;
+  }
+}

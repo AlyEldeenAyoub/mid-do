@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coming Soon</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#e7dbc7] min-h-screen flex items-center justify-center">
+  <div class="flex flex-row w-full h-screen">
+    <!-- Left Section -->
+    <div class="flex flex-1 items-center justify-center bg-gradient-to-br from-[#fff7ed] to-[#e7dbc7]">
+      <div class="max-w-md w-full mx-8">
+        <h1 class="text-5xl font-bold mb-6 text-[#536878] tracking-wide">Coming Soon</h1>
+        <p class="text-[#3b3663] text-lg mb-8">
+          We’re working hard to launch our new website.<br>
+          Stay tuned for something amazing!
+        </p>
+        <form class="flex gap-3" autocomplete="off" action="https://formspree.io/mwpqaqen" onsubmit="event.preventDefault(); alert('Thank you!');" class="flex gap-3">
+          <input 
+            name="waiting-form"
+            type="email"
+            placeholder="Enter your email" 
+            required
+            class="flex-1 px-4 py-3 rounded-lg border border-[#bdb8d7] text-lg bg-[#f5f0e5] focus:outline-none focus:border-[#7f53ac] transition"
+          >
+          <button 
+            type="submit"
+            class="px-5 py-3 rounded-lg bg-[#D2B48C] hover:bg-[#536878] text-white text-lg font-semibold transition"
+          >
+            Notify Me
+          </button>
+        </form>
+      </div>
+    </div>
+    <!-- Right Section -->
+    <div class="flex flex-1 items-center justify-center bg-[#e7dbc7]">
+      <img 
+        src="images\Mid-Do final logo.webp" 
+        alt="Mid-Do Travel Logo" 
+        class="max-w-[80%] max-h-[80vh] rounded-2xl shadow-xl bg-[#eee4d7]"
+      >
+    </div>
+  </div>
+</body>
+</html>
